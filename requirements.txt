@@ -1,0 +1,6 @@
+streamlit==1.51.0
+opencv-python-headless==4.10.0.84
+pillow==11.0.0
+numpy==2.1.2
+scikit-image==0.25.0
+fonttools==4.54.1
